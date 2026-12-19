@@ -1,0 +1,11 @@
+{
+    "nameserver": "",
+    "max retry": 3,
+    "log directory": "/volume1/Automation/ClamAV/logs",
+    "rotate logs": true,
+    "# logs to keep": 30,
+    "db directory": "/volume1/Automation/ClamAV/database",
+    "rotate cdiffs": true,
+    "# cdiffs to keep": 30,
+    "state file": "/volume1/Automation/ClamAV/config/state.json"
+}

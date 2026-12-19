@@ -1,0 +1,9 @@
+venv/
+database/
+backup/
+logs/
+config/config.json
+config/state*.json
+*.log
+*.bak*
+update.lock
